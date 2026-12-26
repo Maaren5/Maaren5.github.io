@@ -1,13 +1,6 @@
 ---
 layout: home
-title: Inicio
 ---
 
-# Bienvenido a mi blog
+Bienvenidos a mi blog. En esta página iré subiendo casos prácticos de ciberseguridad, así como salas de TryHackMe / HackTheBox.
 
-¡Hola! Bienvenido a mi espacio personal.
-
-Aquí compartiré artículos, ideas, proyectos,
-tutoriales y experiencias.
-
-Espero que encuentres contenido interesante.

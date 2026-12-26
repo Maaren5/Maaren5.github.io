@@ -1,0 +1,21 @@
+
+title: "Mi Blog Personal"
+author:
+  name: "Nombre"
+
+description: "descripcion."
+
+theme: minima
+
+lang: es
+
+timezone: Europe/Madrid
+
+show_excerpts: true
+
+url: "https://maaren5.github.io"
+baseurl: ""
+
+markdown: kramdown
+
+permalink: /:categories/:year/:month/:day/:title/
